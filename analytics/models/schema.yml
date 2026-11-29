@@ -1,0 +1,66 @@
+
+models:
+  - name: job_postings
+    description: "A cleaned and transformed version of the raw job postings data, ready for analysis."
+    config:
+      persist_docs:
+        relation: true
+        columns: true
+    columns:
+      - name: job_id
+        description: "A unique identifier for each job posting."
+      - name: job_title
+        description: "The title of the job posting."
+        data_tests:
+          - not_null
+      - name: company_name
+        description: "The name of the company offering the job."
+      - name: job_location
+        description: "The location where the job is based."
+      - name: job_via
+        description: "The source or platform where the job posting was found."
+      - name: job_schedule_type
+        description: "The schedule type for the job, such as full-time or part-time."
+      - name: job_work_from_home
+        description: "Whether the job can be performed remotely."
+      - name: search_date
+        description: "The date the job posting was found during a search."
+      - name: search_term
+        description: "The search term used to find the job posting."
+
+  - name: jobs_per_month
+    description: "A summary of the number of job postings per month, useful for trend analysis."
+    config:
+      persist_docs:
+        relation: true
+        columns: true
+    columns:
+      - name: month
+        description: "The month for which the job postings are counted."
+      - name: role
+        description: "The total number of job postings for the given month."
+
+  - name: top_locations
+    description: "A summary of the top locations with the highest number of job postings."
+    config:
+        persist_docs:
+          relation: true
+          columns: true
+  - name: monthly_summary
+    description: Monthly summary of job postings; one row per month.
+    config:
+      persist_docs:
+        relation: true
+        columns: true
+    columns:
+      - name: month
+        description: Year and month of the summary.
+        data_tests:
+          - unique
+          - not_null
+      - name: total_postings
+        description: All postings that month (summed from jobs_per_month).
+      - name: remote_postings
+        description: Postings flagged remote that month.
+      - name: pct_remote
+        description: Share of the month's postings flagged remote, percent.

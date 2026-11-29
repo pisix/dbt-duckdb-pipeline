@@ -1,0 +1,43 @@
+==================== 2026-11-21T16:29:23.169222Z | 01a1fef0-e75d-7b53-b16c-e80e443c46c0 ====================
+16:29:23.170048 [info ]: Installing dbt project and profile setup
+16:29:23.182620 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+16:29:23.182938 [info ]: Success Project created successfully!
+16:29:23.183028 [info ]: Info Project name: jaffle_shop
+16:29:23.183059 [info ]: Info Project directory: jaffle_shop
+16:29:23.183127 [info ]: Info Setting up your profile...
+16:29:23.183473 [info ]: Info Creating new profile...
+16:29:31.403990 [error]: [IoError (dbt1001)]: Failed to get adapter selection: IO error: read interrupted
+16:29:31.894947 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' with 1 error [8.7s]
+==================== 2026-11-21T16:29:49.349280Z | 01a1fef1-4d94-7082-9f2e-5e78729d7f47 ====================
+16:29:49.352124 [info ]: Installing dbt project and profile setup
+16:29:49.363891 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+16:29:49.365661 [info ]: Success Project created successfully!
+16:29:49.365934 [info ]: Info Project name: analytics
+16:29:49.365967 [info ]: Info Project directory: analytics
+16:29:49.366290 [info ]: Info Setting up your profile...
+16:29:49.370836 [info ]: Info Creating new profile...
+16:30:13.887043 [error]: [IoError (dbt1001)]: Failed to get adapter selection: IO error: read interrupted
+16:30:14.407922 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' with 1 error [25.1s]
+==================== 2026-11-21T16:30:50.668484Z | 01a1fef2-3d1e-7d83-8ff8-a5551d383916 ====================
+16:30:50.671850 [info ]: Installing dbt project and profile setup
+16:30:50.673602 [info ]: Warning Directory 'analytics' already exists, using 'analytics_1' instead
+16:30:50.688862 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+16:30:50.689474 [info ]: Success Project created successfully!
+16:30:50.689513 [info ]: Info Project name: analytics_1
+16:30:50.689904 [info ]: Info Project directory: analytics_1
+16:30:51.459371 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' successfully [790ms]
+==================== 2026-11-21T16:31:17.308212Z | 01a1fef2-a52e-7963-a944-15aacf2bd2ff ====================
+16:31:17.310794 [info ]: Installing dbt project and profile setup
+16:31:17.320115 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+16:31:17.321477 [info ]: Success Project created successfully!
+16:31:17.321672 [info ]: Info Project name: analytics
+16:31:17.321691 [info ]: Info Project directory: analytics
+16:31:17.470316 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' successfully [162ms]
